@@ -1,6 +1,9 @@
 # When
 - 2020/05 ~ 2020/11
 
+# Where
+- (주) 삼진 엘앤디
+
 # Role
 - Defects Detection 관련 Deep Learning Model 논문 Searching 및 구현
 - 광학 물품 조사 및 설계
