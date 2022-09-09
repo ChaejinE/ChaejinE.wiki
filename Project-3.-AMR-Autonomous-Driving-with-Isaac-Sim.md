@@ -20,7 +20,7 @@
 
 ### 화물 진입 시나리오 Detail
 ![image](https://user-images.githubusercontent.com/69780812/189310354-1ef6addd-2a10-4d0b-9863-c9359f32b301.png)
-- Container 아래래를 detection 하면서 가운데로 진입
+- Container 아래를 cam으로 detection하면서 최대한 가운데로 진입
 
 ![image](https://user-images.githubusercontent.com/69780812/189310467-e40ca75f-62f0-4e4e-940a-60140ed45971.png)
 - 2D Lidar로 Pose Fine Tuning 후 정중앙으로 진입
