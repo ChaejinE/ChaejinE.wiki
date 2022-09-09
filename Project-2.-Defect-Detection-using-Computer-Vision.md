@@ -2,7 +2,7 @@
 - 2020/11 ~ 2020/02
 
 # Role
-- Computer Vision Algorithm 구현
+- Computer Vision Algorithm Develop
 
 # Description
 ## 너트 삽입 불량 Inspection Algorithm
