@@ -5,7 +5,7 @@
 - Hancom Academy NVIDIA 기반 자율주행 교육 이수
 
 # Role
-- Autonomous Driving 시나리오 구현
+- 물류 창고 Autonomous Driving 시나리오 구현
 
 # Description
 ## Overview
