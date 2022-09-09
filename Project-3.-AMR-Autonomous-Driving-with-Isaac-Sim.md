@@ -23,4 +23,4 @@
 - Container 아래를 cam으로 detection하면서 최대한 가운데로 진입
 
 ![image](https://user-images.githubusercontent.com/69780812/189310467-e40ca75f-62f0-4e4e-940a-60140ed45971.png)
-- 2D Lidar로 Pose Fine Tuning 후 정중앙으로 진입
+- 특정 거리 만큼 진입 후 2D Lidar로 Pose Fine Tuning 후 정중앙으로 진입
