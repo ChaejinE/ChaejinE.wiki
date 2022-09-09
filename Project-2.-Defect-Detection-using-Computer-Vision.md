@@ -1,11 +1,11 @@
 # When
 - 2020/11 ~ 2020/02
 
-# Role
-- Computer Vision Algorithm Develop
-
 # Where
 - (주)삼진엘앤디
+
+# Role
+- Computer Vision Algorithm Develop
 
 # Description
 - [Github](https://github.com/ChaejinE/ESS_Inspect)
