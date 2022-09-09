@@ -4,6 +4,9 @@
 # Role
 - Computer Vision Algorithm Develop
 
+# Where
+- (주)삼진엘앤디
+
 # Description
 - [Github](https://github.com/ChaejinE/ESS_Inspect)
 - 보안상 UI 이미지 X
