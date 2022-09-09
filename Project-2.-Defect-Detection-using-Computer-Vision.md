@@ -5,6 +5,9 @@
 - Computer Vision Algorithm Develop
 
 # Description
+- [Github](https://github.com/ChaejinE/ESS_Inspect)
+- 보안상 UI 이미지 X
+
 ## 너트 삽입 불량 Inspection Algorithm
 ![image](https://user-images.githubusercontent.com/69780812/189305156-0d3c6a6f-b1bb-49e3-8e44-0749712ccf6b.png)
 - 왼쪽이 정상, 오른쪽이 불량
