@@ -10,7 +10,7 @@
 # Description
 ## Overview
 ![image](https://user-images.githubusercontent.com/69780812/189307958-4a0712e0-ab5f-4580-b4e6-03f8910b78be.png)
-- 물류 운반 Fulfillment Cycle에서 빨간 부분인 물류 Picking -> 배송 부분에서 들어가는 인력 보조를 목표로 구현
+- 물류 운반 Fulfillment Cycle에서 빨간 부분인 물류 Picking -> 배송 부분에서 들어가는 운반 인력 보조 기능
 
 ## Scenario
 ### [DEMO Video](https://www.youtube.com/watch?v=RTxQUHCtFu8&t=5s)
