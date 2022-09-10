@@ -5,7 +5,7 @@
 - (주)삼진엘앤디
 
 # Purpose
-- 본사 ESS 시료 Defects Detection S/W 납품
+- 본사 ESS 시료 Defects Detection S/W 제공
 
 # Role
 - Computer Vision Algorithm Develop
