@@ -4,6 +4,9 @@
 # Where
 - (주)삼진엘앤디
 
+# Purpose
+- um 단위 dust detection 용 Deep Learning을 이용한 Defects Inspector 납품
+
 # Role
 - Defects Detection 관련 Deep Learning Model 논문 Searching 및 구현
 - 광학 물품 조사 및 설계
