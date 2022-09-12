@@ -16,7 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/69780812/189661139-8afe1ef4-58e3-42d0-954a-9ccbec21038b.png)
 - CVAT의 Automation Labeling 기능 또입
-- nuclio 숙지 후 Custom Model 등록
+- [nuclio](https://nuclio.io/docs/latest/setup/docker/getting-started-docker/) 숙지 후 Custom Model 등록
 
 ![image](https://user-images.githubusercontent.com/69780812/189660623-94a27d70-2390-432d-97ad-e54289a56eeb.png)
 - Custom Model로 Auto Labeling 가능하도록 인프라 구축
