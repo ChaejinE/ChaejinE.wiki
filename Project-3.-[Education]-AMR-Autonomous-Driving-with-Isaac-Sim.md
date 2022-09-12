@@ -24,3 +24,9 @@
 
 ![image](https://user-images.githubusercontent.com/69780812/189310467-e40ca75f-62f0-4e4e-940a-60140ed45971.png)
 - 특정 거리 만큼 진입 후 2D Lidar로 Pose Fine Tuning 후 정중앙으로 진입
+
+## Client Request 구상
+![image](https://user-images.githubusercontent.com/69780812/189688750-7b1c895d-451e-471f-bc2a-8fbd65374c87.png)
+
+## User를 위한 Diagram 작성
+![image](https://user-images.githubusercontent.com/69780812/189688862-da093ce1-8989-4676-8b23-06c200829193.png)
