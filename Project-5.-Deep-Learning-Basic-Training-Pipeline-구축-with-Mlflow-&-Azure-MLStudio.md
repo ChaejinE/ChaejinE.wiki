@@ -11,9 +11,7 @@
 - 딥러닝 Training Pipeline 구축
 
 # Description
-![image](https://user-images.githubusercontent.com/69780812/189653478-ee98bf2d-3c2b-4412-b472-11a7159e0bc0.png)
-- 딥러닝 파이프라인 Life cycle을 위와 같이 설계.
-- 여러 Life cycle에서 빨간 박스 부분 중 Training & Tracking 부분을 우선 순위로 두고, 개발 진행 
+- MLOps Life cycle 중 Training & Tracking 부분을 우선 순위로 두고, 개발 진행 
 - mlflow(tracking & model Versioning)도입
   - 원활한 experiment tracking 공유를 위해 Azure MLStudio를 mlflow tracking server로 도입
 
