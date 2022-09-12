@@ -11,7 +11,7 @@
 - 3D Position Estimation S/W Develop
 
 # Description
-- dark programmer가 말하는 지면 투영 방법 중 [3D 변환](https://darkpgmr.tistory.com/153)을 이용한 방법을 선택하여 진행.
+- 여러 지면 투영 방법 중 [3D 변환](https://darkpgmr.tistory.com/153)을 이용한 방법을 선택하여 진행.
 - 3D 변환 방법은 Single Cam에 대한 방법론으로 Object가 지면에 있다는 가정하에 World 좌표계에서 Object가 지면상의 어느 위치에 있는지를 알아내는 간단한 카메라 기반 거리 추정 방법
 - 서스펜션으로 인해 처짐을 고려한 로봇 Base link의 ground를 World 좌표계로 기준 지정.
 
