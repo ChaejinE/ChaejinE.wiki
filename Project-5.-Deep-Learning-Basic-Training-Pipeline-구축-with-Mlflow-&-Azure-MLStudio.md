@@ -5,12 +5,13 @@
 - (주) Neubility
 
 # Purpose
-- 딥러닝 학습 결과 공유 및 모델 버저닝을 통한 관리 필요성 인지
+- 딥러닝 학습 결과 공유 및 모델 버저닝을 통한 관리
 
 # Role
 - 딥러닝 Training Pipeline 구축
 
 # Description
+- 딥러닝 학습 결과 공유 및 모델 버저닝을 통한 관리 필요성 인지
 - MLOps Life cycle 중 Training & Tracking 부분을 우선 순위로 두고, 개발 진행 
 - mlflow(tracking & model Versioning)도입
   - 원활한 experiment tracking 공유를 위해 Azure MLStudio를 mlflow tracking server로 도입
