@@ -9,7 +9,7 @@
 - 물류 Picking -> 배송 부분에서 들어가는 운반 인력 보조 기능 시뮬레이션
 
 # Role
-- 물류 창고 Autonomous Driving 시나리오 구현
+- NVIDIA Issac-Sim 에서 물류 창고 Autonomous Driving 시나리오 구현
 
 # Description
 ## Scenario
