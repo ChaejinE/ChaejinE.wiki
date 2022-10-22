@@ -16,13 +16,23 @@
 
 # Description
 ## 0. Basic Pipeline 구상
-![image](https://user-images.githubusercontent.com/69780812/197320647-04aa7f1f-7c22-43fb-a7bf-014919ec35db.png)
+![image](https://user-images.githubusercontent.com/69780812/197320999-ddc16b8c-1509-4242-94c0-80d4f7eb404e.png)
 
 ## 1. Data Collection & Data Upload Automation
-![image](https://user-images.githubusercontent.com/69780812/197320768-9d5a6474-e68b-49a7-ac60-9bedc2f1339d.png)
+### Summary
+![image](https://user-images.githubusercontent.com/69780812/197321009-75b6ea59-12be-4462-b17e-17b651ce4a79.png)
+
 - Data Recording Program을 통한 Image Data, Inference 결과를 특정 시간 간격으로 Recording
 - 이후, 해당 결과를 Azure Blob Storage로 차례대로 업로드.
 
-![image](https://user-images.githubusercontent.com/69780812/197320739-b91c0b53-9afa-4f1a-a391-7a4f1888cc02.png)
-
+### Detail
 - Data Recording을 하기 전 로봇의 정보를 등록
+
+![image](https://user-images.githubusercontent.com/69780812/197320782-42d6246c-5f10-4327-a924-da19a5ac459c.png)
+
+![image](https://user-images.githubusercontent.com/69780812/197320965-8b0adcd8-06d2-4a44-967d-ca26194276d4.png)
+
+
+![image](https://user-images.githubusercontent.com/69780812/197320810-04ef8cbb-baf8-4c0d-9d66-d112dad1a09d.png)
+
+- 업로드 중, 성공, 실패 File List를 확인 가능하도록 개발
