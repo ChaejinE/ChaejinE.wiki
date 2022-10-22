@@ -2,7 +2,7 @@
 - 2022/03 ~
 
 # Company
-- Neubility
+- (주) Neubility
 
 # Purpose
 - 데이터 구축 자동화
