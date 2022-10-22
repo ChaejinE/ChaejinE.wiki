@@ -1,23 +1,33 @@
 # When
-- 2022/04 ~ 2022/06
+- 2022/07 ~
 
 # Where
 - (주) Neubility
 
 # Purpose
-- 카메라를 이용해 후방에서 객체를 인지하여 접촉 사고 방지
+- 카메라를 이용한 객체 3D Position 추정
 
 # Role
 - 3D Position Estimation S/W Develop
 
 # Description
+## 1. 3D transformation method
+### Summary
 - 여러 지면 투영 방법 중 [3D 변환](https://darkpgmr.tistory.com/153)을 이용한 방법을 선택하여 진행.
 - 3D 변환 방법은 Single Cam에 대한 방법론으로 Object가 지면에 있다는 가정하에 World 좌표계에서 Object가 지면상의 어느 위치에 있는지를 알아내는 간단한 카메라 기반 거리 추정 방법
-- 서스펜션으로 인해 처짐을 고려한 로봇 Base link의 ground를 World 좌표계로 기준 지정.
 
-![image](https://user-images.githubusercontent.com/69780812/189477723-dce12ab9-d983-49a2-9abc-1189a4225f3f.png)
-- 왼쪽 그림 처럼 2D Image의 Point(u, v)를 Suscribe 하면, Transformation Matrix를 통해 오른쪽 그림 처럼 로봇 좌표계 기준 3D Position(x, y, z)를 계산하여 Publish 한다. 
+### Detail
+| 2D to 3D Test |
+| ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/189477723-dce12ab9-d983-49a2-9abc-1189a4225f3f.png) |
+- Image의 Point(u, v)를 Suscribe 하면, Transformation Matrix를 통해 오른쪽 그림 처럼 로봇 좌표계 기준 3D Position(x, y, z)를 계산하여 Publish 한다.
 
+| 미성형 불량 |
+| ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/197325570-3e4ea1df-0946-4e02-bd4f-8c3563830a35.gif) |
+- 카메라로만 객체의 위치를 파악하여 서비스 모듈로 적용
+
+## 2. 
 ## Appendix
 ![image](https://user-images.githubusercontent.com/69780812/189477799-f64d4bea-1321-480d-a948-af4edce3020b.png)
 - 위 수식을 이용해 base_link에서의 X, Y 좌표를 찾을 수 있었다. (Z=0, Object는 지면에 있다는 가정)
