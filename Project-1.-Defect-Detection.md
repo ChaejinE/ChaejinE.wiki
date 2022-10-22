@@ -13,7 +13,7 @@
 - 광학 물품 조사 및 설계
 
 # Description
-## 1. um 먼지 Detection
+## 1. dust(um) Detection
 ### Summary
 - 작은 결함을 찾는 Deep Learning model 논문 Searching
 - 결함 데이터 수집 및 해당 모델 검증
