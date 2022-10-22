@@ -1,7 +1,7 @@
 # When
 - 2021/04 ~ 2021/09
 
-# Where
+# 
 - Hancom Academy NVIDIA 기반 자율주행 교육 이수
 
 # Purpose
