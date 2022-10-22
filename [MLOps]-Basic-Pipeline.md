@@ -70,5 +70,6 @@
 - Azure MLStudio 로깅 및 결과 공유
 
 ## 4. Model Deployment
+- 구상중 ...
 ### Summary
 ### Detail
