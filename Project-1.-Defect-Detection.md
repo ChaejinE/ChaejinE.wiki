@@ -1,5 +1,5 @@
 # When
-- 2020/05 ~ 2021/02
+- 2020/02 ~ 2021/03
 
 # Company
 - (주)삼진엘앤디
@@ -34,3 +34,21 @@
 | ![image](https://user-images.githubusercontent.com/69780812/189302175-9d646d89-a923-48b4-8a18-e30c98d5dd80.png) | ![image](https://user-images.githubusercontent.com/69780812/189301939-6567ff98-7b86-4493-8472-16ca3436f723.png) |
 - 4 면의 결함을 동시에 처리하기 위한 Machine Setup 진행
 - 위 먼지들을 Segmentation 기반으로 학습한 모델을 통해 검출하는 S/W 개발 (보안상 UI는 게시 X)
+
+## 2. ESS 결함 Detection
+### Summary
+- 정상과 결함과의 차이를 구분하는 Computer Vision SW 개발
+
+### Detail
+| 너트 삽입 불량 | 미성형 불량 |
+| ------------- | ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/189305156-0d3c6a6f-b1bb-49e3-8e44-0749712ccf6b.png) | ![image](https://user-images.githubusercontent.com/69780812/189305873-194cd81b-7fe6-4053-8c8b-378d8f5a4e52.png) |
+
+- 너트 삽입 불량
+  - 불량 데이터 확인 후 여러 실험 진행
+  - 대부분의 삽입 불량 시 오른쪽과 같이 윗면, 아랫면 구멍의 차이 분포가 차이가 많이 나는 것을 확인
+  - Gray Convert -> 너트 윗면 아랫면 면적차이 계산 (Contours, area) -> threshold 지정 후 불량 검사
+- 미성형 불량
+  - 불량 데이터 확인 후 여러 실험 진행
+  - 정상, 비정상 이미지에서 해당 ROI의 유사도가 명확히 차이는 것을 확인
+  - Gray Convert -> Histogram -> 정상 이미지들의 Histogram 평균을 threshold로 불량 검사
