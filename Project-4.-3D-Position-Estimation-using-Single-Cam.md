@@ -24,7 +24,7 @@
 
 | Test |
 | ------------- |
-| ![image](https://user-images.githubusercontent.com/69780812/197325570-3e4ea1df-0946-4e02-bd4f-8c3563830a35.gif) |
+| ![image](https://user-images.githubusercontent.com/69780812/197326329-c348bc3d-5c65-4536-b3fb-34c4d7e4f2fd.gif) |
 - 카메라로만 객체의 위치를 파악하여 서비스 모듈로 적용
 
 ## 2. Prior height information method
@@ -39,6 +39,7 @@
 
 | Test |
 | ------------- |
-| ![image](https://user-images.githubusercontent.com/69780812/197326329-c348bc3d-5c65-4536-b3fb-34c4d7e4f2fd.gif) |
+| ![image](https://user-images.githubusercontent.com/69780812/197325570-3e4ea1df-0946-4e02-bd4f-8c3563830a35.gif) |
+
 
 ## 3. Prior z-axis, Prior height information method
