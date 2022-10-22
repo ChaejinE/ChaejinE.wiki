@@ -26,13 +26,13 @@
 - 이후, 해당 결과를 Azure Blob Storage로 차례대로 업로드.
 
 ### Detail
-- Data Recording을 하기 전 로봇의 정보 및 수행할 Task 등록
-
 | Robot 정보 등록  | Record 로봇 리스트 | 업로드 상태 확인 |
 | ------------- | ------------- | ------------- |
 | ![image](https://user-images.githubusercontent.com/69780812/197320782-42d6246c-5f10-4327-a924-da19a5ac459c.png)  | ![image](https://user-images.githubusercontent.com/69780812/197320965-8b0adcd8-06d2-4a44-967d-ca26194276d4.png)  | ![image](https://user-images.githubusercontent.com/69780812/197320810-04ef8cbb-baf8-4c0d-9d66-d112dad1a09d.png) |
-
-- 업로드 중, 성공, 실패 File List를 확인 가능하도록 개발
+- Data Recording 준비를 위한 Page
+  - Data Recording을 하기 전 로봇의 정보 및 수행할 Task 등록
+  - Record 수행하는 Robot List up
+  - 업로드 중, 성공, 실패 File List를 확인
 
 ## 2. Data Extract & Labeling
 ### Summary
@@ -40,8 +40,11 @@
 - Web Server로 Data 추출 후 Labeling 진행
 
 ### Detail
-- Data Extract를 위한 Page 개발
-
+| Image Extract Page  | CVAT Auto Labeling |
+| ------------- | ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/197323030-9683a42b-31b1-44a8-9d2e-8211ff8ac8f7.png) | 
+![image](https://user-images.githubusercontent.com/69780812/197323159-8628778d-d150-460b-9ab2-e5319b3e709d.png) |
+- Data Extract를 위한 Page
 - nuclio platform을 활용한 Semi-AutoLabeling 도입
   - Custom model 이용
 
@@ -55,14 +58,16 @@
 - train/test를 담당하는 github respository는 Azure MLstudio로 artifacts, best model, parameters를 logging 
 
 ### Detail
-- 이미지 추출을 위한 Page 개발
-
-- Training을 하기 위한 Page 개발
-
+| Train/Test page  | Metric | Artifacts | Models |
+| ------------- | ------------- | ------------- | ------------- |
+| 
+![image](https://user-images.githubusercontent.com/69780812/197323337-0485ab51-88d2-4c65-a47a-8017b4bb12ad.png) | 
+![image](https://user-images.githubusercontent.com/69780812/197323423-5457d0cc-a9b8-4f2a-ab9f-f92ad6892a54.png) | 
+![image](https://user-images.githubusercontent.com/69780812/197323432-9c8dc15d-a11b-4ed6-9899-af62c390864d.png) | 
+![image](https://user-images.githubusercontent.com/69780812/197323439-56e3f0ca-e7c7-4cad-9ff3-abb180c008a6.png) |
+- Training을 하기 위한 Page
 - Mlflow API를 통해 model repository 제어 코드 개발
-
 - Model Repository에 mlflow api를 통해 logging 코드 적용
-
 - Azure MLStudio 로깅 및 결과 공유
 
 ## 4. Model Deployment
