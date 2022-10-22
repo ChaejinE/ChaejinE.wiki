@@ -40,10 +40,9 @@
 - Web Server로 Data 추출 후 Labeling 진행
 
 ### Detail
-| Image Extract Page  | CVAT Auto Labeling |
+| Image Extract Page | CVAT Auto Labeling |
 | ------------- | ------------- |
-| ![image](https://user-images.githubusercontent.com/69780812/197323030-9683a42b-31b1-44a8-9d2e-8211ff8ac8f7.png) | 
-![image](https://user-images.githubusercontent.com/69780812/197323159-8628778d-d150-460b-9ab2-e5319b3e709d.png) |
+| ![image](https://user-images.githubusercontent.com/69780812/197323030-9683a42b-31b1-44a8-9d2e-8211ff8ac8f7.png) | ![image](https://user-images.githubusercontent.com/69780812/197323522-587421c6-56d0-4e46-bef0-5f887314b64b.png) |
 - Data Extract를 위한 Page
 - nuclio platform을 활용한 Semi-AutoLabeling 도입
   - Custom model 이용
@@ -58,13 +57,13 @@
 - train/test를 담당하는 github respository는 Azure MLstudio로 artifacts, best model, parameters를 logging 
 
 ### Detail
-| Train/Test page  | Metric | Artifacts | Models |
-| ------------- | ------------- | ------------- | ------------- |
-| 
-![image](https://user-images.githubusercontent.com/69780812/197323337-0485ab51-88d2-4c65-a47a-8017b4bb12ad.png) | 
-![image](https://user-images.githubusercontent.com/69780812/197323423-5457d0cc-a9b8-4f2a-ab9f-f92ad6892a54.png) | 
-![image](https://user-images.githubusercontent.com/69780812/197323432-9c8dc15d-a11b-4ed6-9899-af62c390864d.png) | 
-![image](https://user-images.githubusercontent.com/69780812/197323439-56e3f0ca-e7c7-4cad-9ff3-abb180c008a6.png) |
+| Train/Test page  | Metric |
+| ------------- | ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/197323337-0485ab51-88d2-4c65-a47a-8017b4bb12ad.png) | ![image](https://user-images.githubusercontent.com/69780812/197323423-5457d0cc-a9b8-4f2a-ab9f-f92ad6892a54.png) |
+
+| Artifacts | Models |
+| ------------- | ------------- |
+| ![image](https://user-images.githubusercontent.com/69780812/197323432-9c8dc15d-a11b-4ed6-9899-af62c390864d.png) | ![image](https://user-images.githubusercontent.com/69780812/197323439-56e3f0ca-e7c7-4cad-9ff3-abb180c008a6.png) |
 - Training을 하기 위한 Page
 - Mlflow API를 통해 model repository 제어 코드 개발
 - Model Repository에 mlflow api를 통해 logging 코드 적용
