@@ -20,9 +20,9 @@
 
 ## 1. Data Collection & Data Upload Automation
 ### Summary
-![image](https://user-images.githubusercontent.com/69780812/197321812-6b8f2a1d-2fd8-42bd-aa35-9e54af8f997b.png)
+![image](https://user-images.githubusercontent.com/69780812/197322588-fbe0eddf-7ce5-438b-94e5-1e9cff89f360.png)
 - Data Collection & Upload 할지를 Server에 Request
-- Data Recording Program을 통한 Image Data, Inference 결과를 특정 시간 간격으로 Recording
+- 데이터 수집이라는 응답을 받으면, Data Recording Program을 실행하여 Image Data, Inference 결과를 특정 시간 간격으로 Recording
 - 이후, 해당 결과를 Azure Blob Storage로 차례대로 업로드.
 
 ### Detail
