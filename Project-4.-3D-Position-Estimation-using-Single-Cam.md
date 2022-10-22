@@ -29,7 +29,7 @@
 
 ## 2. Prior height information method
 ### Summary
-- 1번 방법은 객체의 거리가 멀어질수록 3D Position 오차가 심하게 발생
+- 1번 방법은 객체의 거리가 멀어질 수록 3D Position 오차가 심하게 발생
   - 먼 거리에서 가까이 올 수록 객체의 위치에 대한 흔들림 현상, 급격한 Position 변화가 발생
 - 객체의 높이(Prior height)와 Bounding Box의 비율을 이용하여 흔들림현상 제거
 
@@ -43,3 +43,7 @@
 
 
 ## 3. Prior z-axis, Prior height information method
+### Summary
+- 2번 방법은 객체가 언덕위에 있으나 평지에 있으나 Bounding Box의 크기가 일정하면 같은 3D Position으로 추정된다.
+- 1번 방법을 Enhancement 하고자 하는 방법
+- 적용 구상중
