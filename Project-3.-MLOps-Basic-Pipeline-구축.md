@@ -1,5 +1,5 @@
 # When
-- 2022/03 ~
+- 2022/03 ~ 2022/12
 
 # Company
 - (주) Neubility
