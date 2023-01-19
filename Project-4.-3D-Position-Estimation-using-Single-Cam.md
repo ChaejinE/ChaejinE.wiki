@@ -22,12 +22,12 @@
 | ![image](https://user-images.githubusercontent.com/69780812/189477723-dce12ab9-d983-49a2-9abc-1189a4225f3f.png) |
 - Image의 Point(u, v)를 Suscribe 하면, Transformation Matrix를 통해 오른쪽 그림 처럼 로봇 좌표계 기준 3D Position(x, y, z)를 계산하여 Publish 한다.
 
-<!--
+
 | Test |
 | ------------- |
 | ![image](https://user-images.githubusercontent.com/69780812/197326329-c348bc3d-5c65-4536-b3fb-34c4d7e4f2fd.gif) |
 - 카메라로만 객체의 위치를 파악하여 서비스 모듈로 적용
--->
+
 ## 2. Prior height information method
 ### Summary
 - 1번 방법은 객체의 거리가 멀어질 수록 3D Position 오차가 심하게 발생
