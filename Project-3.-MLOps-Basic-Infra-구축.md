@@ -1,20 +1,20 @@
-# When
+# 🗓️ When
 - 2022/03 ~ 2022/12
 
-# Company
+# 🏢 Company
 - (주) Neubility
 
-# Goal
+# 🏆 Goal
 - 데이터 업로드 및 처리 자동화
 - 모델 학습 공유 및 모델 버전 관리 인프라 도입
 
-# Role
+# 🙇🏻‍♂️ Role
 - 데이터 처리를 위한 웹페이지 개발
   - Backend(Django), Frontend(Vue.js)
 - mlflow 도입 및 적용
 - Azure MLStudio 도입 및 적용
 
-# Description
+# 📝 Description
 ## 0. Basic Pipeline 구상
 ![image](https://user-images.githubusercontent.com/69780812/197320999-ddc16b8c-1509-4242-94c0-80d4f7eb404e.png)
 
