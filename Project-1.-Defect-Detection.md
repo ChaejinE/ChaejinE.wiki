@@ -2,7 +2,7 @@
 - 2020/02 ~ 2021/03
 
 # Company
-- (주)삼진엘앤디
+- [(주)삼진엘앤디](http://www.samjin.co.kr/kor/)
 
 # Purpose
 - 시료의 결함을 Detection해서 고객 제품의 품질 향상
