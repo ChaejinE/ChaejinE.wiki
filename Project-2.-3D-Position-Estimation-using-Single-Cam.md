@@ -2,7 +2,7 @@
 - 2022/05 ~ 2022/12
 
 # 🏢 Company
-- (주) Neubility
+- [(주) Neubility](https://www.neubility.co.kr/)
 
 # 🏆 Goal
 - 카메라를 이용한 객체 3D Position 추정
