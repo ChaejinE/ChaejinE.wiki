@@ -1,18 +1,18 @@
-# When
+# 🗓️ When
 - 2020/02 ~ 2021/03
 
-# Company
+# 🏢 Company
 - [(주)삼진엘앤디](http://www.samjin.co.kr/kor/)
 
-# Purpose
+# 🏆 Goal
 - 시료의 결함을 Detection해서 고객 제품의 품질 향상
 
-# Role
+# 🙇🏻‍♂️ Role
 - Deep Learning Model 논문 Searching 및 구현
 - Computer Vision 기능 개발 및 Test
 - 광학 물품 조사 및 설계
 
-# Description
+# 📝 Description
 ## 1. Dust(um) detection
 ### Summary
 - 작은 결함을 찾는 Deep Learning model 논문 Searching
