@@ -2,7 +2,7 @@
 - 2022/03 ~ 2022/12
 
 # 🏢 Company
-- (주) Neubility
+- [(주) Neubility](https://www.neubility.co.kr/)
 
 # 🏆 Goal
 - 데이터 업로드 및 처리 자동화
