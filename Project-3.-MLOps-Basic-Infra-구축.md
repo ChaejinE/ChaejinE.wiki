@@ -4,15 +4,15 @@
 # Company
 - (주) Neubility
 
-# Purpose
-- 데이터 구축 자동화
-- 모델 학습 공유 및 자동화
-- 모델 배포 자동화
+# Goal
+- 데이터 업로드 및 처리 자동화
+- 모델 학습 공유 및 모델 버전 관리 인프라 도입
 
 # Role
-- Web Server 구축 (Interface 역할)
+- 데이터 처리를 위한 웹페이지 개발
   - Backend(Django), Frontend(Vue.js)
-- MLflow, Azure MLStudio를 이용한 Pipeline 구축
+- mlflow 도입 및 적용
+- Azure MLStudio 도입 및 적용
 
 # Description
 ## 0. Basic Pipeline 구상
@@ -68,8 +68,3 @@
 - Mlflow API를 통해 model repository 제어 코드 개발
 - Model Repository에 mlflow api를 통해 logging 코드 적용
 - Azure MLStudio 로깅 및 결과 공유
-
-## 4. Model Deployment
-- 구상중 ...
-### Summary
-### Detail
