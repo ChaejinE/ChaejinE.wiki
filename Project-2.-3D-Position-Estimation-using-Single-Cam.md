@@ -1,16 +1,16 @@
-# When
+# 🗓️ When
 - 2022/05 ~ 2022/12
 
-# Where
+# 🏢 Company
 - (주) Neubility
 
-# Purpose
+# 🏆 Goal
 - 카메라를 이용한 객체 3D Position 추정
 
-# Role
+# 🙇🏻‍♂️ Role
 - 3D Position Estimation S/W Develop
 
-# Description
+# 📝 Description
 ## 1. 3D transformation method
 
 ### Summary
