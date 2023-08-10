@@ -43,19 +43,26 @@
   - ECR과 연동하여 특정 Pytorch, cuda 버전 컨테이너 이미지를 안정적으로 제공. 특정 환경에서 개발하므로 중구 난방의 환경에서 개발하지 않았게 되었음.
 
 ## CVAT Auto Labeling 적용
-
 ### Summary
 
-<img width="1333" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/cc612337-7091-433d-972d-8487ba7abe62">
-
-<img width="703" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/ebc9fb64-ae13-4f7c-b6d7-4bab28a7e983">
+| Processing... | Result |
+| --- | --- |
+| <img width="1333" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/cc612337-7091-433d-972d-8487ba7abe62"> | <img width="703" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/ebc9fb64-ae13-4f7c-b6d7-4bab28a7e983"> |
 
 ### Detail
 
 ## Kubernetes & Helm 적용
-
-<img width="764" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/00a0beac-4249-48db-8894-3620b864fbf6">
-
 ### Summary
+<p align="center">
+  <img width="764" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/00a0beac-4249-48db-8894-3620b864fbf6" />
+</p>
+<p align="center">
+도식도
+</p>
+
+| CICD | Deployment |
+| --- | --- |
+| <img width="995" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/9b4c1450-0df5-4b40-8051-e2c4993e424b"> | <img width="1160" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/7af0a576-9285-4dac-b77f-fd4cf1a8e608"> |
+
 
 ### Detail
