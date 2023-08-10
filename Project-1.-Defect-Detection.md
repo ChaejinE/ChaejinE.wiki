@@ -7,7 +7,7 @@
 # 🏆 Goal
 - 시료의 결함을 Detection해서 고객 제품의 품질 향상
 
-# 🙇🏻‍♂️ Role
+# 🙇🏻‍♂️ Work
 - Deep Learning Model 논문 Searching 및 구현
 - Computer Vision 기능 개발 및 Test
 - 광학 물품 조사 및 설계
