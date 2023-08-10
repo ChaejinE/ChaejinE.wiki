@@ -41,6 +41,7 @@
 - Kubeflow 환경 구축 후 Notebooks(Jupyter Lab, VSCODE)환경 셋업 및 제공
   - GPU runtime NVIDIA로 셋업
   - ECR과 연동하여 특정 Pytorch, cuda 버전 컨테이너 이미지를 안정적으로 제공. 특정 환경에서 개발하므로 중구 난방의 환경에서 개발하지 않았게 되었음.
+  - 필요한 NAS를 mount 할 수 있도록 셋업
 
 ## CVAT Auto Labeling 적용
 ### Summary
