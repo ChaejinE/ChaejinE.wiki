@@ -8,7 +8,7 @@
 - 데이터 업로드 및 처리 자동화
 - 모델 학습 공유 및 모델 버전 관리 인프라 도입
 
-# 🙇🏻‍♂️ Role
+# 🙇🏻‍♂️ Work
 - 데이터 처리를 위한 웹페이지 개발
   - Backend(Django), Frontend(Vue.js)
 - mlflow 도입 및 적용
