@@ -50,6 +50,7 @@
 | <img width="1333" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/cc612337-7091-433d-972d-8487ba7abe62"> | <img width="703" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/ebc9fb64-ae13-4f7c-b6d7-4bab28a7e983"> |
 
 ### Detail
+- CVAT + [nuclio](https://nuclio.io/)으로 serverless 추론 환경을 구성해 Object Detection, Segmentation 등 다양한 도메인에서 Auto Annotation 기능 구축
 
 ## Basic Deploy 환경 구축
 ### Summary
@@ -66,5 +67,5 @@
 
 ### Detail
 - 모델 배포를 위한 API를 FastAPI로 개발
-- API 코드는 총 4단계 (develop, integration, staging, production) 순으로 최종 production 까지 CICD를 거친다.
+- API 코드는 총 4단계 (develop, integration, staging, production) 순으로 CICD 수행
   - CI는 unittest를 거치고, CD는 Helm을 통해 Cluster로 배포 
