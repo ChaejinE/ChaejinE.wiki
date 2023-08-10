@@ -64,6 +64,18 @@
   - python, cuda, torch 버전 등을 fix 하여 모델 개발의 스펙을 지정하기 쉽도록 하였음.
   - 원하는 환경의 노트북 이미지가 있으면, 셋업하여 제공하였음.
 
+<div align="center">
+
+| 실험 추적 | 모델 버전 관리 |
+| --- | --- |
+| <img width="1089" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/2ae2ad08-22c7-4696-ba3c-cbca40af2ab7"> | 
+<img width="821" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/671f9dd3-c8cc-4bc3-bfa1-f284c5659fd8"> |
+
+</div>
+
+- mlflow를 통한 실험 기록 및 추적 제공
+- mlflow에 모델 저장 및 버전 관리 제공
+
 ## CVAT Auto Labeling 적용
 ### Summary
 - 1차 레이블링을 Auto Labeling으로 대체하여 Data Manager에게 제공
