@@ -76,6 +76,12 @@
 - mlflow를 통한 실험 기록 및 추적 제공
 - mlflow에 모델 저장 및 버전 관리 제공
 
+| Pipeline | 
+| --- | 
+| <img width="484" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/d86dadfb-a93b-4f23-b353-1ee6ad8f2835"> |
+
+- 모델 별 Train-Test 파이프라인을 만들어 Batch 학습 구축
+
 ## CVAT Auto Labeling 적용
 ### Summary
 - 1차 레이블링을 Auto Labeling으로 대체하여 Data Manager에게 제공
