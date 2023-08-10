@@ -13,7 +13,7 @@
 # 🙇🏻‍♂️ Work
 - Kubeflow를 이용한 Experiment Infra 구축
 - CVAT Auto Labeling 적용
-- Kubernetes & Helm 적용
+- Basic Deploy 환경 구축
 
 # 📝 Description
 ## Kubeflow를 이용한 Experiment Infra 구축
@@ -51,7 +51,7 @@
 
 ### Detail
 
-## Kubernetes & Helm 적용
+## Basic Deploy 환경 구축
 ### Summary
 <p align="center">
   <img width="764" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/00a0beac-4249-48db-8894-3620b864fbf6" />
@@ -64,5 +64,7 @@
 | --- | --- |
 | <img width="995" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/9b4c1450-0df5-4b40-8051-e2c4993e424b"> | <img width="1160" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/7af0a576-9285-4dac-b77f-fd4cf1a8e608"> |
 
-
 ### Detail
+- 모델 배포를 위한 API를 FastAPI로 개발
+- API 코드는 총 4단계 (develop, integration, staging, production) 순으로 최종 production 까지 CICD를 거친다.
+  - CI는 unittest를 거치고, CD는 Helm을 통해 Cluster로 배포 
