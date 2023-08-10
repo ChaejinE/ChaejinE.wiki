@@ -55,8 +55,3 @@
 | ![image](https://user-images.githubusercontent.com/69780812/197325570-3e4ea1df-0946-4e02-bd4f-8c3563830a35.gif) |
 
 </div>
-
-## 3. Prior z-axis, Prior height information method
-### Summary
-- 2번 방법은 객체가 언덕위에 있으나 평지에 있으나 Bounding Box의 크기가 일정하면 같은 3D Position으로 추정된다.
-- 1번 방법을 Enhancement 하고자 하는 방법
