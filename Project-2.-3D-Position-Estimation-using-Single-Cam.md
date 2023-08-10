@@ -7,7 +7,7 @@
 # 🏆 Goal
 - 카메라를 이용한 객체 3D Position 추정
 
-# 🙇🏻‍♂️ Role
+# 🙇🏻‍♂️ Work
 - 3D Position Estimation S/W Develop
 
 # 📝 Description
