@@ -76,9 +76,13 @@
 - mlflow를 통한 실험 기록 및 추적 제공
 - mlflow에 모델 저장 및 버전 관리 제공
 
+<div align="center">
+
 | Pipeline | 
 | --- | 
 | <img width="484" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/d86dadfb-a93b-4f23-b353-1ee6ad8f2835"> |
+
+</div>
 
 - 모델 별 Train-Test 파이프라인을 만들어 Batch 학습 구축
 
