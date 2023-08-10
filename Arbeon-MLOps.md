@@ -68,8 +68,7 @@
 
 | 실험 추적 | 모델 버전 관리 |
 | --- | --- |
-| <img width="1089" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/2ae2ad08-22c7-4696-ba3c-cbca40af2ab7"> | 
-<img width="821" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/671f9dd3-c8cc-4bc3-bfa1-f284c5659fd8"> |
+| <img width="1089" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/2ae2ad08-22c7-4696-ba3c-cbca40af2ab7"> | <img width="821" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/671f9dd3-c8cc-4bc3-bfa1-f284c5659fd8"> |
 
 </div>
 
