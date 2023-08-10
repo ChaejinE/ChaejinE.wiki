@@ -11,9 +11,9 @@
 - Model Serving API Deploy
 
 # 🙇🏻‍♂️ Work
-- Kubeflow Notebook + Mlflow를 이용한 Experiment Infra 구축 및 운영
-- Kubeflow Pipeline을 이용한 Basic Continuous Training Pipeline 구축 및 운영 
 - CVAT Auto Labeling 적용
+- Kubeflow Notebook + Mlflow를 이용한 Experiment Infra 구축 및 운영
+- Kubeflow Pipeline을 이용한 Basic Continuous Training Pipeline 구축 및 운영
 - Basic Deploy 환경 구축 및 운영
 
 # 📝 Description
