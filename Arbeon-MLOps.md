@@ -46,9 +46,15 @@
 
 ### Summary
 
+<img width="1333" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/cc612337-7091-433d-972d-8487ba7abe62">
+
+<img width="703" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/ebc9fb64-ae13-4f7c-b6d7-4bab28a7e983">
+
 ### Detail
 
 ## Kubernetes & Helm 적용
+
+<img width="764" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/00a0beac-4249-48db-8894-3620b864fbf6">
 
 ### Summary
 
