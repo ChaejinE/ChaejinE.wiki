@@ -12,7 +12,7 @@
 
 # 🙇🏻‍♂️ Work
 - Kubeflow Notebook + Mlflow를 이용한 Experiment Infra 구축 및 운영
-- Kubeflow Pipeline을 이용한 Continuous Training Pipeline 구축 및 운영 
+- Kubeflow Pipeline을 이용한 Basic Continuous Training Pipeline 구축 및 운영 
 - CVAT Auto Labeling 적용
 - Basic Deploy 환경 구축 및 운영
 
@@ -85,6 +85,7 @@
 </div>
 
 - 모델 별 Train-Test 파이프라인을 만들어 Batch 학습 구축
+- Trigger 시 수행되도록 GitLab CICD를 통해 누적된 데이터를 학습하도록 Basic Continuous Training 진행
 
 ## CVAT Auto Labeling 적용
 ### Summary
