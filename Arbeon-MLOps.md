@@ -93,7 +93,7 @@
 - Model Template Code 개발 후 mlflow을 통한 실험 기록, 모델 저장 코드 적용
   - Python decoreator로 AI 개발자에게 모듈로서 제공
 - 각 Training, Testing 원격 저장소에 CICD 적용
-  - Unittest - Execution Test - Docker build - Pipeline Test - Pipeline Deploy 과정을 수행
+  -  Docker build - Execution Test - Pipeline Test & Pipeline Deploy 과정을 수행
   - stage : develop, integration, production
 
 ## CVAT Auto Labeling 적용
