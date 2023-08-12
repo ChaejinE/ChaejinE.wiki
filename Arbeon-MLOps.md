@@ -80,9 +80,9 @@
 ### Summary
 <div align="center">
 
-| Pipeline | 
-| --- | 
-| <img width="484" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/d86dadfb-a93b-4f23-b353-1ee6ad8f2835"> |
+| Pipeline | CICD |
+| --- | --- |
+| <img width="484" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/d86dadfb-a93b-4f23-b353-1ee6ad8f2835"> | <img width="873" alt="image" src="https://github.com/ChaejinE/ChaejinE/assets/69780812/a65c3b39-1c6d-45e8-98b4-3b701580b813"> |
 
 </div>
 
