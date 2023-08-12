@@ -76,6 +76,8 @@
 - mlflow를 통한 실험 기록 및 추적 제공
 - mlflow에 모델 저장 및 버전 관리 제공
 
+## Kubeflow Pipeline을 이용한 Basic Continuous Training Pipeline 구축 및 운영
+### Summary
 <div align="center">
 
 | Pipeline | 
@@ -86,6 +88,13 @@
 
 - 모델 별 Train-Test 파이프라인을 만들어 Batch 학습 구축
 - Trigger 시 수행되도록 GitLab CICD를 통해 누적된 데이터를 학습하도록 Basic Continuous Training 진행
+
+### Detailed
+- Model Template Code 개발 후 mlflow을 통한 실험 기록, 모델 저장 코드 적용
+  - Python decoreator로 AI 개발자에게 모듈로서 제공
+- 각 Training, Testing 원격 저장소에 CICD 적용
+  - Unittest - Execution Test - Docker build - Pipeline Test - Pipeline Deploy 과정을 수행
+  - stage : develop, integration, production
 
 ## CVAT Auto Labeling 적용
 ### Summary
