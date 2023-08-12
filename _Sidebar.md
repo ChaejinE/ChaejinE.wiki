@@ -1,6 +1,6 @@
 # 📚 Projects
 
-## 1. [📕 Defects Detection](https://github.com/ChaejinE/ChaejinE/wiki/Project-1.-Defect-Detection)
+## 1. [📕 Defects Detection](https://github.com/ChaejinE/ChaejinE/wiki/Project-1.-Defect-Detection-%E2%80%90-SAMJIN-LND)
 
 ## 2. [📕 3D Position Estimation](https://github.com/ChaejinE/ChaejinE/wiki/Project-2.-3D-Position-Estimation-using-Single-Cam)
 
